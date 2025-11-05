@@ -34,6 +34,7 @@ DesignPatterns/
 │       ├── middle.py          # Middle розробник
 │       ├── senior.py          # Senior розробник
 │       └── team_lead.py       # Team Lead
+├── cli.py                     # Інтерактивний CLI інтерфейс
 ├── main.py                    # Демонстраційний код
 └── README.md
 ```
