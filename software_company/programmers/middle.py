@@ -10,16 +10,16 @@ class MiddleProgrammer(Programmer):
 
     def get_skills(self) -> list:
         return [
-            "Experienced programming",
-            "Git (advanced features)",
-            "Application architecture",
+            "Досвідчене програмування",
+            "Git (розширені можливості)",
+            "Архітектура додатків",
             "Code Review",
-            "Refactoring",
-            "Writing tests",
-            "Working with databases"
+            "Рефакторинг",
+            "Написання тестів",
+            "Робота з базами даних"
         ]
 
     def work(self) -> str:
-        return (f"{self._name} ({self.get_level()}) performs complex tasks: "
-                f"developing new features, code optimization, "
-                f"code review for juniors, participating in architecture planning.")
+        return (f"{self._name} ({self.get_level()}) виконує складні завдання: "
+                f"розробка нових функцій, оптимізація коду, "
+                f"код-рев'ю для джуніорів, участь у плануванні архітектури.")

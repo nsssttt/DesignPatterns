@@ -10,21 +10,21 @@ class TeamLead(Programmer):
 
     def get_skills(self) -> list:
         return [
-            "Expert programming",
-            "Team management",
-            "Sprint planning",
-            "Technical leadership",
-            "Mentoring all levels",
-            "Project management",
-            "Stakeholder communication",
-            "Technical decision making",
-            "Task distribution",
-            "Time estimation"
+            "Експертне програмування",
+            "Управління командою",
+            "Планування спринтів",
+            "Технічне лідерство",
+            "Менторство всіх рівнів",
+            "Управління проектами",
+            "Комунікація зі стейкхолдерами",
+            "Прийняття технічних рішень",
+            "Розподіл завдань",
+            "Оцінка часу виконання"
         ]
 
     def work(self) -> str:
-        return (f"{self._name} ({self.get_level()}) manages the team: "
-                f"sprint planning, distributing tasks among developers, "
-                f"technical leadership, team mentoring, "
-                f"communication with management and clients, "
-                f"making key technical decisions.")
+        return (f"{self._name} ({self.get_level()}) керує командою: "
+                f"планування спринтів, розподіл завдань між розробниками, "
+                f"технічне лідерство, менторство команди, "
+                f"комунікація з менеджментом та клієнтами, "
+                f"прийняття ключових технічних рішень.")

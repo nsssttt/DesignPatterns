@@ -10,13 +10,13 @@ class JuniorProgrammer(Programmer):
 
     def get_skills(self) -> list:
         return [
-            "Basic programming",
+            "Базове програмування",
             "Git",
-            "Reading documentation",
-            "Debugging simple code"
+            "Читання документації",
+            "Відладка простого коду"
         ]
 
     def work(self) -> str:
-        return (f"{self._name} ({self.get_level()}) performs simple tasks: "
-                f"bug fixing, writing simple functions, "
-                f"testing code under supervision of senior colleagues.")
+        return (f"{self._name} ({self.get_level()}) виконує прості завдання: "
+                f"виправлення багів, написання простих функцій, "
+                f"тестування коду під наглядом старших колег.")

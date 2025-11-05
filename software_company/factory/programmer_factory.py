@@ -13,7 +13,6 @@ class ProgrammerFactory:
         'junior': JuniorProgrammer,
         'middle': MiddleProgrammer,
         'senior': SeniorProgrammer,
-        'lead': TeamLead,
         'team_lead': TeamLead
     }
 

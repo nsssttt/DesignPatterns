@@ -9,14 +9,14 @@ def print_separator(title: str = ""):
 
 
 def main():
-    print_separator("SOFTWARE DEVELOPMENT COMPANY MANAGEMENT SYSTEM")
-    print("Using Creational Design Pattern: Factory Method")
+    print_separator("СИСТЕМА УПРАВЛІННЯ СОФТВЕРНОЮ КОМПАНІЄЮ")
+    print("Використовується креаційний патерн: Factory Method")
     print_separator()
 
     company = SoftwareCompany("TechSolutions Ukraine")
-    print(f"\nCreated company: {company._name}")
+    print(f"\nСтворено компанію: {company._name}")
 
-    print_separator("STAGE 1: HIRING PROGRAMMERS")
+    print_separator("ЕТАП 1: НАЙМ ПРОГРАМІСТІВ")
 
     company.hire_programmer("junior", "Oleksiy Koval", "Python")
     company.hire_programmer("junior", "Maria Petrenko", "JavaScript")
@@ -26,42 +26,42 @@ def main():
     company.hire_programmer("senior", "Tetiana Melnyk", "DevOps")
     company.hire_programmer("lead", "Sergiy Tymoshenko", "Full Stack")
 
-    print_separator("STAGE 2: TEAM INFORMATION")
+    print_separator("ЕТАП 2: ІНФОРМАЦІЯ ПРО КОМАНДУ")
     print(company.get_team_info())
 
-    print_separator("STAGE 3: DETAILED INFORMATION")
+    print_separator("ЕТАП 3: ДЕТАЛЬНА ІНФОРМАЦІЯ")
     print(company.get_detailed_team_info())
 
-    print_separator("STAGE 4: SALARY STATISTICS")
+    print_separator("ЕТАП 4: СТАТИСТИКА ЗАРПЛАТ")
     stats = company.get_salary_statistics()
-    print(f"\nTotal payroll: ${stats['total']:,.2f}")
-    print(f"Average salary: ${stats['average']:,.2f}")
-    print(f"Minimum salary: ${stats['min']:,.2f}")
-    print(f"Maximum salary: ${stats['max']:,.2f}")
+    print(f"\nЗагальний фонд: ${stats['total']:,.2f}")
+    print(f"Середня зарплата: ${stats['average']:,.2f}")
+    print(f"Мінімальна зарплата: ${stats['min']:,.2f}")
+    print(f"Максимальна зарплата: ${stats['max']:,.2f}")
 
-    print_separator("STAGE 5: WORK PROCESS")
+    print_separator("ЕТАП 5: РОБОЧИЙ ПРОЦЕС")
     print(company.show_work_process())
 
-    print_separator("STAGE 6: STATISTICS BY LEVEL")
+    print_separator("ЕТАП 6: СТАТИСТИКА ЗА РІВНЯМИ")
     levels = ['junior', 'middle', 'senior', 'team lead']
     for level in levels:
         programmers = company.get_programmers_by_level(level)
-        print(f"{level.capitalize()}: {len(programmers)} programmers")
+        print(f"{level.capitalize()}: {len(programmers)} програмістів")
 
-    print_separator("STAGE 7: FIRING A PROGRAMMER")
+    print_separator("ЕТАП 7: ЗВІЛЬНЕННЯ ПРОГРАМІСТА")
     junior_programmers = company.get_programmers_by_level('junior')
     if junior_programmers:
         company.fire_programmer(junior_programmers[0])
-        print(f"\nCurrent number of programmers: {company.get_programmers_count()}")
+        print(f"\nПоточна кількість програмістів: {company.get_programmers_count()}")
 
-    print_separator("DEMONSTRATION COMPLETED")
-    print(f"\nFinal company state: {company}")
-    print("\nFactory Method pattern successfully demonstrated!")
-    print("Benefits:")
-    print("  ✓ Simplifies creation of different object types")
-    print("  ✓ Centralized creation logic")
-    print("  ✓ Easy to add new programmer types")
-    print("  ✓ Follows Open/Closed principle (SOLID)")
+    print_separator("ДЕМОНСТРАЦІЯ ЗАВЕРШЕНА")
+    print(f"\nФінальний стан компанії: {company}")
+    print("\nПатерн Factory Method успішно продемонстровано!")
+    print("Переваги:")
+    print("  ✓ Спрощує створення різних типів об'єктів")
+    print("  ✓ Централізована логіка створення")
+    print("  ✓ Легко додавати нові типи програмістів")
+    print("  ✓ Дотримується принципу Open/Closed (SOLID)")
     print_separator()
 
 

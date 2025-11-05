@@ -26,11 +26,11 @@ class Programmer(ABC):
         pass
 
     def get_info(self) -> str:
-        return (f"Name: {self._name}\n"
-                f"Level: {self._level}\n"
-                f"Specialization: {self._specialization}\n"
-                f"Salary: ${self._salary}\n"
-                f"Skills: {', '.join(self._skills)}")
+        return (f"Ім'я: {self._name}\n"
+                f"Рівень: {self._level}\n"
+                f"Спеціалізація: {self._specialization}\n"
+                f"Зарплата: ${self._salary}\n"
+                f"Навички: {', '.join(self._skills)}")
 
     def __str__(self) -> str:
         return f"{self._level} {self._name} ({self._specialization})"

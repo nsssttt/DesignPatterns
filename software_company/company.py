@@ -12,23 +12,23 @@ class SoftwareCompany:
     def hire_programmer(self, level: str, name: str, specialization: str) -> Programmer:
         programmer = self._factory.create_programmer(level, name, specialization)
         self._programmers.append(programmer)
-        print(f"✓ Hired: {programmer}")
+        print(f"✓ Найнято: {programmer}")
         return programmer
 
     def fire_programmer(self, programmer: Programmer) -> bool:
         if programmer in self._programmers:
             self._programmers.remove(programmer)
-            print(f"✗ Fired: {programmer}")
+            print(f"✗ Звільнено: {programmer}")
             return True
         return False
 
     def get_team_info(self) -> str:
         if not self._programmers:
-            return f"Company '{self._name}' doesn't have any programmers yet."
+            return f"Компанія '{self._name}' ще не має жодного програміста."
 
         info = [f"\n{'=' * 60}"]
-        info.append(f"Company: {self._name}")
-        info.append(f"Number of programmers: {len(self._programmers)}")
+        info.append(f"Компанія: {self._name}")
+        info.append(f"Кількість програмістів: {len(self._programmers)}")
         info.append(f"{'=' * 60}\n")
 
         for i, programmer in enumerate(self._programmers, 1):
@@ -38,10 +38,10 @@ class SoftwareCompany:
 
     def get_detailed_team_info(self) -> str:
         if not self._programmers:
-            return f"Company '{self._name}' doesn't have any programmers yet."
+            return f"Компанія '{self._name}' ще не має жодного програміста."
 
         info = [f"\n{'=' * 60}"]
-        info.append(f"Company: {self._name}")
+        info.append(f"Компанія: {self._name}")
         info.append(f"{'=' * 60}\n")
 
         for i, programmer in enumerate(self._programmers, 1):
@@ -70,10 +70,10 @@ class SoftwareCompany:
 
     def show_work_process(self) -> str:
         if not self._programmers:
-            return "No programmers to work."
+            return "Немає програмістів для роботи."
 
         info = [f"\n{'=' * 60}"]
-        info.append(f"Work process at '{self._name}':")
+        info.append(f"Робочий процес у '{self._name}':")
         info.append(f"{'=' * 60}\n")
 
         for programmer in self._programmers:

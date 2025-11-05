@@ -10,19 +10,19 @@ class SeniorProgrammer(Programmer):
 
     def get_skills(self) -> list:
         return [
-            "Expert programming",
-            "Architecture design",
-            "Mentorship",
-            "Code Review (expert level)",
-            "Performance optimization",
-            "Complex systems development",
-            "DevOps practices",
-            "Technical debt management",
-            "Design patterns"
+            "Експертне програмування",
+            "Проектування архітектури",
+            "Менторство",
+            "Code Review (експертний рівень)",
+            "Оптимізація продуктивності",
+            "Розробка складних систем",
+            "DevOps практики",
+            "Управління технічним боргом",
+            "Патерни проектування"
         ]
 
     def work(self) -> str:
-        return (f"{self._name} ({self.get_level()}) performs expert tasks: "
-                f"system architecture design, mentoring junior/middle developers, "
-                f"solving complex technical problems, code review, "
-                f"optimizing performance of critical components.")
+        return (f"{self._name} ({self.get_level()}) виконує експертні завдання: "
+                f"проектування архітектури системи, менторство junior/middle розробників, "
+                f"вирішення складних технічних проблем, код-рев'ю, "
+                f"оптимізація продуктивності критичних компонентів.")
